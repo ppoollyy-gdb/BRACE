@@ -1,0 +1,8 @@
+__pycache__/
+.venv/
+.pytest_cache/
+runs/
+repair_design/dataset/input/
+repair_design/dataset/output/
+.ipynb_checkpoints/
+repair_design/results/

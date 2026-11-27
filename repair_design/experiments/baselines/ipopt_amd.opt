@@ -1,0 +1,2 @@
+# Avoid the METIS ordering path; model and SCIP optimality tolerances unchanged.
+mumps_pivot_order 0

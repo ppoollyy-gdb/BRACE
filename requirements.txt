@@ -1,0 +1,8 @@
+numpy==2.0.2
+pandas==2.2.2
+scipy==1.15.3
+numba==0.61.2
+cvxpy==1.7.5
+clarabel==0.11.1
+pyscipopt==6.3.0
+highspy==1.15.1
